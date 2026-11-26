@@ -1,10 +1,10 @@
-[README.md](https://github.com/user-attachments/files/35462114/README.md)
+[README.md](https://github.com/user-attachments/files/35462198/README.md)
 <div align="center">
 
 <img src="assets/hero.svg?v=1" alt="Arham Ashraf, Flutter Developer at iTechGemini" width="100%">
 
-<img src="assets/about-life.svg?v=1" alt="Wh
-at Arham builds and what he enjoys outside code" width="100%">
+<img src="assets/about-life.svg?v=1" alt="What Arham 
+builds and what he enjoys outside code" width="100%">
 
 <img src="assets/stack.svg?v=1" alt="Tech stack: Flutter, Dart, Firebase, Git, GitHub and more" width="100%">
 
