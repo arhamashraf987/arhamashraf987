@@ -1,29 +1,30 @@
-# Hi, I'm Arham Ashraf 👋
-### Flutter Developer | BSIT Student
+[README.md](https://github.com/user-attachments/files/35462114/README.md)
+<div align="center">
 
-I am a passionate Flutter Developer with hands-on experience building AI-powered, cross-platform mobile applications. Currently interning at I Tech Gemini, focusing on clean architecture, state management, and seamless API integrations.
+<img src="assets/hero.svg?v=1" alt="Arham Ashraf, Flutter Developer at iTechGemini" width="100%">
 
----
+<img src="assets/about-life.svg?v=1" alt="Wh
+at Arham builds and what he enjoys outside code" width="100%">
 
-### 💼 Internship Contributions (I Tech Gemini)
-These are the production-level applications I have contributed to during my internship:
-* 📱 **ThumbGen:** [View Repository](https://github.com/daniyaladil/thumb_gen) — AI-powered Flutter application layout.
-* 🤖 **Persona AI:** [View Repository](https://github.com/hamzaali163/persona_ai) — Advanced AI services integration.
-* 🎨 **Brandify:** [View Repository]([https://github.com](https://github.com/rohanirshad/brandify)) — Clean, responsive pixel-perfect UI.
-* 🖋️ **Tattoo AI:** [View Repository](https://github.com/rohanirshad/tattoo_ai) — State management and feature development.
+<img src="assets/stack.svg?v=1" alt="Tech stack: Flutter, Dart, Firebase, Git, GitHub and more" width="100%">
 
-### 🚀 Personal Projects
-* 🧠 **Inspire Me App:** [View Repository](https://github.com/arhamashraf987/Weather-app) — Firebase Auth, Cloud Firestore, and GetX state management.
-* ☀️ **Weather App:** [View Repository](https://github.com/arhamashraf987/Inspire-Me) — Real-time location-based weather tracking via REST APIs.
-* 🌐 **Portfolio Website:** [View Repository](https://github.com/arhamashraf987/Portfolio) — Personal showcase built with Flutter/Dart.
+<img src="assets/id-dashboard.svg?v=1" alt="Animated ID badge for Arham Ashraf with repository list" width="100%">
 
----
+</div>
 
-### 🛠️ Tech Stack & Skills
-* **Languages:** Dart, HTML/CSS, SQL
-* **Frameworks & Tools:** Flutter, GetX, Provider, Bloc, REST APIs, Firebase
-* **Version Control:** Git & GitHub
+## Projects
 
-### 🔗 Connect With Me
-* 💼 **LinkedIn:** [linkedin.com/in/arham-ashraf](https://linkedin.com/in/arham-ashraf)
-* 📧 **Email:** arhamashraf987@gmail.com
+| Project | What it is | Repository |
+| --- | --- | --- |
+| **RetailFlow** | Flutter e-commerce app built as my BSIT final-year project: authentication, product browsing and management, cart, and order-related features. | [retailFlow](https://github.com/arhamashraf987/retailFlow) |
+| **InspireMe** | Motivational quotes app with Firebase Authentication, Firestore-based quotes, favourites, Provider state management, SharedPreferences and light/dark mode. | [Inspire-Me](https://github.com/arhamashraf987/Inspire-Me) |
+| **Loopin** | Flutter project. | [Loopin](https://github.com/arhamashraf987/Loopin) |
+| **WeatherApp** | Flutter weather application. | [Weather-app](https://github.com/arhamashraf987/Weather-app) |
+
+<div align="center">
+
+<img src="assets/connect.svg?v=1" alt="Arham pointing toward his GitHub and LinkedIn links" width="100%">
+
+**[GitHub: arhamashraf987](https://github.com/arhamashraf987)** &nbsp;·&nbsp; **[LinkedIn: arham-ashraf](https://linkedin.com/in/arham-ashraf)**
+
+</div>
