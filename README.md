@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35463484/README.md)
+[README.md](https://github.com/user-attachments/files/35494884/README.md)
 <div align="center">
 
 <img src="assets/hero.svg?v=1" alt="Arham Ashraf, Flutter Developer at iTechGemini" width="100%">
@@ -7,7 +7,7 @@
 
 <img src="assets/stack.svg?v=1" alt="Tech stack: Flutter, Dart, Firebase, Git, GitHub and more" width="100%">
 
-<img src="assets/id-dashboard.svg?v=1" alt="Animated ID badge for Arham Ashraf with repository list" width="100%">
+<img src="assets/id-dashboard.svg?v=2" alt="Animated ID badge for Arham Ashraf with repository list" width="100%">
 
 </div>
 
@@ -26,7 +26,10 @@ Flutter Developer at iTechGemini (Lahore), building production AI-powered mobile
 
 <div align="center">
 
-<img src="assets/connect.svg?v=1" alt="Arham pointing toward his GitHub and LinkedIn links" width="100%">
+<img src="assets/connect.svg?v=2" alt="Arham pointing toward his GitHub and LinkedIn cards" width="100%">
+
+<a href="https://github.com/arhamashraf987"><img src="assets/connect-github.svg?v=2" alt="GitHub: arhamashraf987" width="49%"></a>
+<a href="https://linkedin.com/in/arham-ashraf"><img src="assets/connect-linkedin.svg?v=2" alt="LinkedIn: arham-ashraf" width="49%"></a>
 
 **[GitHub: arhamashraf987](https://github.com/arhamashraf987)** &nbsp;·&nbsp; **[LinkedIn: arham-ashraf](https://linkedin.com/in/arham-ashraf)**
 
